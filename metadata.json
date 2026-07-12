@@ -1,0 +1,6 @@
+{
+  "name": "Dushant Portfolio",
+  "description": "A high-fidelity spatial developer portfolio for Dushant, a Computer Science Engineering student, featuring projects, skills, designs, certificates, and an interactive inquiry form.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

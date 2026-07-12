@@ -1,0 +1,5 @@
+Please upload your photo to this directory (public/) and name it:
+
+hero-photo.jpg
+
+The portfolio landing page is configured to load this image automatically for the Hero section.
