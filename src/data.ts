@@ -2,13 +2,13 @@ import { Project, SkillCategory, DesignItem, CertificateItem } from './types';
 
 export const projectsData: Project[] = [
   {
-    id: 'paisa-tracker',
-    title: 'Paisa Tracker',
-    description: 'A modern personal expense tracker designed for students using UPI. Features quick expense logging, dashboard analytics, a dedicated Father Payback (Shop Expense) system, and friend money tracking.',
+    id: 'telecam',
+    title: 'TeleCam',
+    description: 'A consent-first Python Windows webcam automation app that captures images at configurable intervals during an authorized session and delivers them to Telegram. Features system tray integration, a smart network monitor, and secure environment-based credentials.',
     image: '',
-    tags: ['JavaScript', 'HTML', 'CSS'],
-    codeUrl: 'https://github.com/dushant2301/Paisa_Tracker',
-    liveUrl: 'https://paisatracker.vercel.app/dashboard',
+    tags: ['Python', 'OpenCV', 'Telegram Bot API', 'Tkinter'],
+    codeUrl: 'https://github.com/dushant2301/TeleCam',
+    liveUrl: '',
   },
   {
     id: 'aarogya-lekha',

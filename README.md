@@ -22,7 +22,7 @@ You can view the deployed website here: **[portfolio-dushant](https://portfolio-
 
 1. **Modern Hero & About Section:** Includes a professional profile layout highlighting education, based location, interest areas, current tech stacks being learned, and spoken languages.
 2. **Text-Focused Featured Projects:** Clean, minimalist cards showcasing my real GitHub repositories:
-   * **Paisa Tracker:** Student-focused UPI expense manager with live Vercel demo link.
+   * **TeleCam:** Consent-first Python Windows webcam automation app with system tray integration, smart network monitoring, and Telegram image delivery.
    * **Aarogya Lekha:** Secure digital health ledger using QR codes.
    * **ChessMaster:** Interactive browser-based chess game.
    * **Traffic Intersection Simulator:** Round-robin intersection flow simulation using Python & Pygame.

@@ -12,7 +12,7 @@ export default function App() {
   const [activeSection, setActiveSection] = useState('home');
 
   useEffect(() => {
-    const sections = ['home', 'about', 'projects', 'skills', 'contact'];
+    const sections = ['home', 'about', 'skills', 'projects', 'contact'];
     
     const observerOptions = {
       root: null,
