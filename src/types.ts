@@ -29,3 +29,42 @@ export interface CertificateItem {
   image: string;
   skillsVerified: string[];
 }
+
+export type BlogCategory =
+  | 'All'
+  | 'Full-Stack'
+  | 'HealthTech'
+  | 'Cybersecurity'
+  | 'UI & Motion';
+
+export interface BlogSection {
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+  code?: {
+    label: string;
+    snippet: string;
+  };
+  callout?: string;
+}
+
+export interface RelatedProjectLink {
+  name: string;
+  href: string;
+  description: string;
+  external?: boolean;
+}
+
+export interface BlogPost {
+  slug: string;
+  title: string;
+  metaTitle: string;
+  metaDescription: string;
+  keywords: string[];
+  category: Exclude<BlogCategory, 'All'>;
+  readTime: string;
+  publishedDate: string;
+  excerpt: string;
+  content: BlogSection[];
+  relatedProjects: RelatedProjectLink[];
+}

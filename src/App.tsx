@@ -5,6 +5,7 @@ import About from './components/About';
 import InfoCards from './components/InfoCards';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
+import Blog from './components/Blog';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 
@@ -12,7 +13,7 @@ export default function App() {
   const [activeSection, setActiveSection] = useState('home');
 
   useEffect(() => {
-    const sections = ['home', 'about', 'skills', 'projects', 'contact'];
+    const sections = ['home', 'about', 'skills', 'projects', 'blog', 'contact'];
     
     const observerOptions = {
       root: null,
@@ -78,7 +79,10 @@ export default function App() {
         {/* 5. Custom analytical project emulators */}
         <Projects />
 
-        {/* 8. Decryption feedback inquire form */}
+        {/* 6. SEO-optimized engineering blog */}
+        <Blog />
+
+        {/* 7. Decryption feedback inquire form */}
         <Contact />
 
       </main>
