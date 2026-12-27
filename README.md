@@ -3,7 +3,7 @@
 A sleek, premium, and highly responsive developer portfolio website designed to showcase my B.Tech Computer Science Engineering background, tech stack, and real-world projects.
 
 ## 🚀 Live Demo
-You can view the deployed website here: **[Vercel Deployment Link](https://portfolio-dushant.vercel.app)** *(Update this once deployed)*
+You can view the deployed website here: **[portfolio-dushant](https://portfolio-dushant.vercel.app)** 
 
 ---
 
